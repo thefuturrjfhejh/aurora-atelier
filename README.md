@@ -1,8 +1,39 @@
+<a href="https://thefuturrjfhejh.github.io/aurora-atelier/redline/"><img src="redline/media/cover.jpg" width="100%" alt="Aurora • Selva Redline by Sad Albert. The Vela R at Selva Grande."></a>
+
+<div align="center">
+
+**[▶ Play Redline](https://thefuturrjfhejh.github.io/aurora-atelier/redline/Aurora.html)　 · 　[Hear V8 Live](https://thefuturrjfhejh.github.io/aurora-atelier/redline/#sound)　 · 　[Offline download](https://github.com/thefuturrjfhejh/aurora-atelier/releases/download/selva-redline-v1.0.0/Selva-Redline.html)　 · 　[Controls](https://thefuturrjfhejh.github.io/aurora-atelier/redline/#controls)　 · 　[Release notes](https://github.com/thefuturrjfhejh/aurora-atelier/releases/tag/selva-redline-v1.0.0)**
+
+</div>
+
+# Aurora 5　/　Selva Redline
+
+A wet road, a rear-view mirror full of trees and a V8 climbing through the gears. **Selva Redline** is the latest edition of **Sad Albert**’s browser driving game, built with OpenAI Codex.
+
+[**Start in the forest**](https://thefuturrjfhejh.github.io/aurora-atelier/redline/) with the Vela R. Switch to the rally cockpit with **Shift + C**. When you reach the coast, try the jumps at Volare. Or skip straight to a three-car pileup with **Shift + 0**, hold **W** and press **Enter** for the replay.
+
+<a href="redline/media/cockpit.webp"><img width="49%" src="redline/media/cockpit.webp" alt="Rally cockpit and navigation screen"></a>
+<a href="redline/media/domino.webp"><img width="49%" src="redline/media/domino.webp" alt="Three-car pileup at Volare"></a>
+<a href="redline/media/forest.webp"><img width="49%" src="redline/media/forest.webp" alt="Chase camera on the Selva Grande stage"></a>
+<a href="redline/media/gold.webp"><img width="49%" src="redline/media/gold.webp" alt="The Vela R at sunset on the coast"></a>
+
+### What changed
+
+- **Handling** — Sport and Touring leave more grip for steering under throttle. Press **E** to change the setup.
+- **Contact** — Nudge traffic, knock out a wheel or push a wreck across the runway. Press **Y** to cycle traffic.
+- **Sound** — V8 Live blends recordings with generated effects. Listen from the cockpit and chase camera, or press **N** for the original mix.
+- **Offline** — [Save one HTML file](https://github.com/thefuturrjfhejh/aurora-atelier/releases/download/selva-redline-v1.0.0/Selva-Redline.html) and open it in desktop Chrome or Edge with WebGL 2. No installer needed.
+
+[Redline source and tests](redline/) · [Credits and licenses](redline/CREDITS.md) · [Original Atelier edition](https://thefuturrjfhejh.github.io/aurora-atelier/)
+
+---
+
+
 <a href="https://thefuturrjfhejh.github.io/aurora-atelier/"><img src="media/cover.png" width="100%" alt="Aurora 5 · Atelier — the Vela R at Costa di Sole, by sad albert"></a>
 
 <div align="center">
 
-**[▶  Play in browser](https://thefuturrjfhejh.github.io/aurora-atelier/Aurora.html)　 · 　[Watch both films](https://thefuturrjfhejh.github.io/aurora-atelier/#screen)　 · 　[Download offline](https://github.com/thefuturrjfhejh/aurora-atelier/releases/latest)　 · 　[Driver’s guide](https://thefuturrjfhejh.github.io/aurora-atelier/)**
+**[▶  Play in browser](https://thefuturrjfhejh.github.io/aurora-atelier/Aurora.html)　 · 　[Watch both films](https://thefuturrjfhejh.github.io/aurora-atelier/#screen)　 · 　[Download offline](https://github.com/thefuturrjfhejh/aurora-atelier/releases/tag/v5.1.0)　 · 　[Driver’s guide](https://thefuturrjfhejh.github.io/aurora-atelier/)**
 
 </div>
 
