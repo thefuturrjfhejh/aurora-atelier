@@ -1,0 +1,50 @@
+name: Selva Redline
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'redline/src/**'
+      - 'redline/assets/**'
+      - 'redline/Aurora.html'
+      - 'redline/lab/**'
+      - 'redline/bundle.cjs'
+      - '.github/workflows/redline.yml'
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    defaults:
+      run:
+        working-directory: redline
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          sparse-checkout: redline
+      - name: Check the forest launch, steering and collisions
+        run: |
+          node lab/check.cjs
+          node lab/modes.cjs
+          node lab/impact.cjs
+          node lab/roadtest.cjs
+          node lab/selva-grip.cjs
+      - name: Package and verify all embedded game files
+        run: |
+          node bundle.cjs
+          node lab/verify.cjs
+      - name: Drive both editions in Chrome
+        env:
+          LIBGL_ALWAYS_SOFTWARE: '1'
+        run: |
+          xvfb-run -a node lab/chrome.mjs
+          xvfb-run -a node lab/chrome.mjs --offline
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: selva-captures
+          path: redline/captures/*.jpg
+          retention-days: 2
+          if-no-files-found: ignore
